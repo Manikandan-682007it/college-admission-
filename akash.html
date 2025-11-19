@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Admission Management</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+        header{background:#003e7f;color:white;padding:15px 40px;display:flex;justify-content:space-between;align-items:center;}
+        header h1{font-size:26px;}nav a{color:white;text-decoration:none;margin-left:20px;font-size:18px;}nav a:hover{color:yellow;}
+        .hero{background:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b') center/cover no-repeat;height:65vh;display:flex;flex-direction:column;justify-content:center;align-items:center;color:white;text-align:center;padding:20px;}
+        .hero .btn{margin-top:20px;padding:12px 30px;background:#ffcc00;color:black;text-decoration:none;font-size:18px;border-radius:5px;} .hero .btn:hover{background:#ffaa00;}
+        .courses{padding:50px;background:#f5f5f5;} .courses h2{text-align:center;margin-bottom:30px;font-size:28px;}
+        .course-box{width:30%;background:white;padding:25px;border-radius:8px;box-shadow:0 0 10px #ccc;text-align:center;}
+        .course-container{display:flex;gap:30px;justify-content:center;}
+        .admission{padding:50px;} .admission h2{text-align:center;margin-bottom:25px;}
+        form{width:450px;margin:auto;background:#fff;padding:25px;border-radius:10px;box-shadow:0 0 10px #bbb;}
+        form label{display:block;font-weight:bold;margin-top:10px;} form input, form select, form textarea{width:100%;padding:10px;border-radius:6px;border:1px solid #888;margin-top:5px;}
+        form button{width:100%;padding:12px;margin-top:20px;background:#003e7f;color:white;font-size:18px;border:none;border-radius:5px;} form button:hover{background:#002a55;}
+        .contact{background:#003e7f;color:white;text-align:center;padding:40px;} footer{background:#002545;color:white;text-align:center;padding:15px;}
+    </style>
+</head>
+<body>
+<header><h1>College Admission Portal</h1><nav><a href="#home">Home</a><a href="#courses">Courses</a><a href="#admission">Admission</a><a href="#contact">Contact</a></nav></header>
+<section class="hero" id="home"><h1>Welcome to Our Admission System</h1><p>Your journey to success starts here</p><a href="#admission" class="btn">Apply Now</a></section>
+<section class="courses" id="courses"><h2>Available Courses</h2><div class="course-container"><div class="course-box"><h3>B.E. Computer Science</h3><p>Learn coding, software, AI & more.</p></div><div class="course-box"><h3>B.E. Mechanical Engineering</h3><p>Study machines, design & manufacturing.</p></div><div class="course-box"><h3>B.E. ECE</h3><p>Electronics, circuits & communication.</p></div></div></section>
+<section class="admission" id="admission"><h2>Admission Form</h2><form><label>Full Name</label><input type="text" placeholder="Enter your name"><label>Email</label><input type="email" placeholder="Enter your email"><label>Phone Number</label><input type="text" placeholder="Enter your phone number"><label>Course Selection</label><select><option>Select a Course</option><option>B.E. CSE</option><option>B.E. Mechanical</option><option>B.E. ECE</option><option>B.Sc IT</option></select><label>Address</label><textarea rows="4" placeholder="Enter your address"></textarea><button type="submit">Submit</button></form></section>
+<section class="contact" id="contact"><h2>Contact Us</h2><p>Email: college@edu.com</p><p>Phone: +91 98765 43210</p><p>Address: RMK Engineering College, Chennai</p></section>
+<footer><p>© 2025 College Admission Management | All Rights Reserved</p></footer>
+</body>
+</html>
